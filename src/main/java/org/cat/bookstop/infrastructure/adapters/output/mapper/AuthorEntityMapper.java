@@ -1,0 +1,14 @@
+package org.cat.bookstop.infrastructure.adapters.output.mapper;
+
+import org.cat.bookstop.domain.model.Author;
+import org.cat.bookstop.infrastructure.adapters.output.AuthorEntity;
+import org.mapstruct.Mapper;
+import org.mapstruct.factory.Mappers;
+
+@Mapper
+public interface AuthorEntityMapper {
+    AuthorEntityMapper INSTANCE = Mappers.getMapper(AuthorEntityMapper.class);
+
+    AuthorEntity toAuthorEntity(Author author);
+    Author toAuthor(AuthorEntity authorEntity);
+}
